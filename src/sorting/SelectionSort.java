@@ -10,7 +10,7 @@ public class SelectionSort {
 		
 		for (int i=0; i<a.length-1; i++)  {
 			
-			for (int j=i+1; j<a.length-1; j++)  {
+			for (int j=i; j<a.length-1; j++)  {
 				
 				if (a[i] > a[j+1])
 					swap(a, i, j+1);
